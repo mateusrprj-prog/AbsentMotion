@@ -10098,6 +10098,57 @@
      ]
     }
    }
+  },
+  "meshwarp": {
+   "name": "Mesh Warp",
+   "description": "Mendistorsi layer dengan mesh kontrol 3×3. Gerakkan empat titik kontrol di bagian dalam untuk membentuk ulang gambar; Strength mengatur perpaduan deformasi. Titik kontrol dapat dianimasikan dengan keyframe.",
+   "params": {
+    "topLeft": {
+     "label": "Kiri atas"
+    },
+    "topRight": {
+     "label": "Kanan atas"
+    },
+    "bottomLeft": {
+     "label": "Kiri bawah"
+    },
+    "bottomRight": {
+     "label": "Kanan bawah"
+    },
+    "strength": {
+     "label": "Kekuatan"
+    }
+   }
+  },
+  "liquify": {
+   "name": "Liquify",
+   "description": "Kuas Liquify radial dengan mode Push, Expand, Contract, dan Twirl. Atur pusat, ukuran, kekuatan, dan sudut kuas. Versi awal ini menggunakan satu cap kuas yang dapat diedit; lukisan dengan banyak goresan, tekanan pena, dan riwayat goresan direncanakan untuk tahap berikutnya.",
+   "params": {
+    "center": {
+     "label": "Pusat kuas"
+    },
+    "brushSize": {
+     "label": "Ukuran kuas"
+    },
+    "strength": {
+     "label": "Kekuatan"
+    },
+    "mode": {
+     "label": "Alat",
+     "options": [
+      "Dorong",
+      "Perbesar",
+      "Perkecil",
+      "Putar"
+     ]
+    },
+    "angle": {
+     "label": "Sudut dorong"
+    },
+    "hardness": {
+     "label": "Kekerasan"
+    }
+   }
   }
  }
 }
