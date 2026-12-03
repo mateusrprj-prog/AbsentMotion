@@ -10098,6 +10098,57 @@
      ]
     }
    }
+  },
+  "meshwarp": {
+   "name": "Mesh Warp",
+   "description": "Vervormt de laag met een 3×3-controlenet. Sleep de vier binnenste controlepunten om de afbeelding opnieuw vorm te geven; Sterkte bepaalt de mate van vervorming. Punten kunnen met keyframes worden geanimeerd.",
+   "params": {
+    "topLeft": {
+     "label": "Linksboven"
+    },
+    "topRight": {
+     "label": "Rechtsboven"
+    },
+    "bottomLeft": {
+     "label": "Linksonder"
+    },
+    "bottomRight": {
+     "label": "Rechtsonder"
+    },
+    "strength": {
+     "label": "Sterkte"
+    }
+   }
+  },
+  "liquify": {
+   "name": "Liquify",
+   "description": "Radiaal Liquify-penseel met de modi Push, Expand, Contract en Twirl. Stel het midden, de grootte, sterkte en hoek van het penseel in. Deze eerste versie gebruikt één bewerkbare penseelstempel; meerdere streken, druk en streekgeschiedenis volgen later.",
+   "params": {
+    "center": {
+     "label": "Penseelmiddelpunt"
+    },
+    "brushSize": {
+     "label": "Penseelgrootte"
+    },
+    "strength": {
+     "label": "Sterkte"
+    },
+    "mode": {
+     "label": "Gereedschap",
+     "options": [
+      "Duwen",
+      "Uitbreiden",
+      "Inkrimpen",
+      "Draaien"
+     ]
+    },
+    "angle": {
+     "label": "Duwhoek"
+    },
+    "hardness": {
+     "label": "Hardheid"
+    }
+   }
   }
  }
 }
