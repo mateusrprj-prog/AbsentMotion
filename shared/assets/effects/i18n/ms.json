@@ -10098,6 +10098,57 @@
      ]
     }
    }
+  },
+  "meshwarp": {
+   "name": "Mesh Warp",
+   "description": "Mengubah bentuk lapisan dengan jaringan kawalan 3×3. Seret empat titik kawalan di bahagian dalam untuk membentuk semula imej; Strength mengawal tahap ubah bentuk. Titik kawalan boleh dianimasikan menggunakan bingkai utama.",
+   "params": {
+    "topLeft": {
+     "label": "Atas kiri"
+    },
+    "topRight": {
+     "label": "Atas kanan"
+    },
+    "bottomLeft": {
+     "label": "Bawah kiri"
+    },
+    "bottomRight": {
+     "label": "Bawah kanan"
+    },
+    "strength": {
+     "label": "Kekuatan"
+    }
+   }
+  },
+  "liquify": {
+   "name": "Liquify",
+   "description": "Berus Liquify jejari dengan mod Push, Expand, Contract dan Twirl. Tetapkan pusat, saiz, kekuatan dan sudut berus. Versi awal ini menggunakan satu cap berus yang boleh diedit; lukisan berbilang strok, tekanan dan sejarah strok akan ditambah kemudian.",
+   "params": {
+    "center": {
+     "label": "Pusat berus"
+    },
+    "brushSize": {
+     "label": "Saiz berus"
+    },
+    "strength": {
+     "label": "Kekuatan"
+    },
+    "mode": {
+     "label": "Alat",
+     "options": [
+      "Tolak",
+      "Kembangkan",
+      "Kecutkan",
+      "Putar"
+     ]
+    },
+    "angle": {
+     "label": "Sudut tolakan"
+    },
+    "hardness": {
+     "label": "Kekerasan"
+    }
+   }
   }
  }
 }
