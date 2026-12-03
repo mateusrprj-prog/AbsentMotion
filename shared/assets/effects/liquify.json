@@ -1,0 +1,71 @@
+{
+ "id": "liquify",
+ "name": "Liquify",
+ "category": "distort",
+ "since": "5.5.0",
+ "description": "A radial Liquify brush with Push, Expand, Contract and Twirl modes. Set the brush center, size, strength and angle. This first version uses one editable brush stamp; multi-stroke painting, pressure input and stroke history are planned separately.",
+ "params": [
+  {
+   "id": "center",
+   "label": "Brush Center",
+   "type": "point",
+   "default": [
+    0.5,
+    0.5
+   ],
+   "min": 0,
+   "max": 1,
+   "step": 0.001,
+   "section": "Brush"
+  },
+  {
+   "id": "brushSize",
+   "label": "Brush Size",
+   "type": "float",
+   "default": 0.2,
+   "min": 0.01,
+   "max": 1.5,
+   "step": 0.005
+  },
+  {
+   "id": "strength",
+   "label": "Strength",
+   "type": "float",
+   "default": 0.5,
+   "min": -1,
+   "max": 1,
+   "step": 0.01
+  },
+  {
+   "id": "mode",
+   "label": "Tool",
+   "type": "choice",
+   "default": 0,
+   "options": [
+    "Push",
+    "Expand",
+    "Contract",
+    "Twirl"
+   ]
+  },
+  {
+   "id": "angle",
+   "label": "Push Angle",
+   "type": "angle",
+   "default": 0,
+   "min": -3600,
+   "max": 3600,
+   "step": 1
+  },
+  {
+   "id": "hardness",
+   "label": "Hardness",
+   "type": "float",
+   "default": 0.35,
+   "min": 0,
+   "max": 1,
+   "step": 0.01
+  }
+ ],
+ "sksl": "uniform shader image;\nuniform float2 size;\nuniform float4 screen;\nuniform float time;\nuniform float2 center;\nuniform float brushSize;\nuniform float strength;\nuniform float mode;\nuniform float angle;\nuniform float hardness;\n\nhalf4 main(float2 coord) {\n    float2 c = center * size;\n    float2 d = coord - c;\n    float radius = max(brushSize * min(size.x, size.y), 1.0);\n    float len = length(d);\n    if (len >= radius || abs(strength) < 0.0001) return image.eval(coord);\n    float u = clamp(1.0 - len / radius, 0.0, 1.0);\n    float soft = mix(u * u * (3.0 - 2.0 * u), u, clamp(hardness, 0.0, 1.0));\n    float2 source = coord;\n    if (mode < 0.5) {\n        float a = radians(angle);\n        float2 direction = float2(cos(a), sin(a));\n        source -= direction * strength * radius * soft;\n    } else if (mode < 1.5) {\n        float scale = 1.0 - strength * soft * 0.75;\n        source = c + d * scale;\n    } else if (mode < 2.5) {\n        float scale = 1.0 + strength * soft * 0.75;\n        source = c + d * scale;\n    } else {\n        float a = strength * 6.2831853 * soft;\n        float cs = cos(a);\n        float sn = sin(a);\n        source = c + float2(cs * d.x - sn * d.y, sn * d.x + cs * d.y);\n    }\n    source = clamp(source, screen.xy + 0.5, screen.xy + screen.zw - 0.5);\n    return image.eval(source);\n}"
+}
