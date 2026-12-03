@@ -10101,7 +10101,7 @@
   },
   "meshwarp": {
    "name": "Mesh Warp",
-   "description": "Deforma a camada com uma malha de controle 3×3. Mova os quatro pontos internos para remodelar a imagem; Strength controla a intensidade.",
+   "description": "Deforma a camada com uma malha de controle 3×3. Arraste os quatro pontos internos para remodelar a imagem; Intensidade controla a mistura da deformação. Os pontos podem ser animados com quadros-chave.",
    "params": {
     "topLeft": {
      "label": "Superior esquerdo"
@@ -10122,7 +10122,7 @@
   },
   "liquify": {
    "name": "Liquify",
-   "description": "Pincel radial Liquify com modos Empurrar, Expandir, Contrair e Girar. Esta primeira versão usa uma única área de pincel editável; pintura com múltiplos traços, pressão e histórico serão implementados separadamente.",
+   "description": "Pincel radial Liquify com os modos Empurrar, Expandir, Contrair e Girar. Ajuste o centro, o tamanho, a intensidade e o ângulo do pincel. Esta versão inicial usa uma única área de pincel editável; pintura com vários traços, pressão e histórico de pinceladas serão implementados depois.",
    "params": {
     "center": {
      "label": "Centro do pincel"
