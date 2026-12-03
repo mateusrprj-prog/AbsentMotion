@@ -74,7 +74,9 @@ Workflow: `.github/workflows/build.yml`.
 - [ ] Testes de determinismo, bordas, memória e desempenho em imagem/vídeo.
 
 ### Fase 3 — Integração e validação
-- [ ] Incluir os dois efeitos no catálogo e na busca/categoria Distort somente quando o renderer estiver pronto.
+- [x] Registrar Mesh Warp e Liquify no catálogo Distort com shaders SkSL funcionais (primeira versão parametrizada).
+- [ ] Substituir os quatro controles numéricos do Mesh Warp por grade visual 3×3 arrastável na prévia.
+- [ ] Evoluir Liquify de um único carimbo radial para pintura com múltiplos traços, pressão, interpolação e histórico.
 - [ ] Validar salvamento/reabertura de projeto.
 - [ ] Validar preview e exportação em imagens e vídeos.
 - [ ] Medir desempenho e memória no POCO X7 Pro.
@@ -92,4 +94,8 @@ Workflow: `.github/workflows/build.yml`.
 - Criada a branch `feature/mesh-warp-liquify`.
 - Confirmado acesso de escrita ao repositório do usuário.
 - Confirmados os pontos de extensão do catálogo, renderer C++/Skia, UI Kotlin e testes.
-- Nenhum dos dois novos efeitos foi ainda implementado; nenhum APK modificado foi compilado nesta etapa.
+- Adicionados `meshwarp.json` e `liquify.json` com renderização SkSL, parâmetros animáveis e listagem no catálogo Distort.
+- Mesh Warp inicial: quatro pontos internos de uma malha 3×3, com intensidade; ainda sem overlay/drag direto da malha na prévia.
+- Liquify inicial: carimbo radial parametrizado com Push, Expand, Contract e Twirl; ainda sem pintura multi-traço, pressão real ou undo/redo por pincelada.
+- Traduções pt-BR dos dois efeitos adicionadas.
+- APK ainda não compilado nem validado; build exige workflow GitHub Actions com SDK/NDK/Skia.
