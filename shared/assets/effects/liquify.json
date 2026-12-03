@@ -2,7 +2,6 @@
  "id": "liquify",
  "name": "Liquify",
  "category": "distort",
- "since": "5.5.0",
  "description": "A radial Liquify brush with Push, Expand, Contract and Twirl modes. Set the brush center, size, strength and angle. This first version uses one editable brush stamp; multi-stroke painting, pressure input and stroke history are planned separately.",
  "params": [
   {
