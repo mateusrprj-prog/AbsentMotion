@@ -10098,6 +10098,57 @@
      ]
     }
    }
+  },
+  "meshwarp": {
+   "name": "Mesh Warp",
+   "description": "Verformt die Ebene mit einem 3×3-Kontrollnetz. Ziehe die vier inneren Kontrollpunkte, um das Bild neu zu formen; Stärke steuert die Mischung der Verformung. Die Punkte lassen sich mit Keyframes animieren.",
+   "params": {
+    "topLeft": {
+     "label": "Oben links"
+    },
+    "topRight": {
+     "label": "Oben rechts"
+    },
+    "bottomLeft": {
+     "label": "Unten links"
+    },
+    "bottomRight": {
+     "label": "Unten rechts"
+    },
+    "strength": {
+     "label": "Stärke"
+    }
+   }
+  },
+  "liquify": {
+   "name": "Liquify",
+   "description": "Radialer Liquify-Pinsel mit den Modi Push, Expand, Contract und Twirl. Lege Mittelpunkt, Größe, Stärke und Winkel des Pinsels fest. Diese erste Version verwendet einen bearbeitbaren Pinselstempel; mehrere Pinselstriche, Stiftdruck und ein Strichverlauf folgen später.",
+   "params": {
+    "center": {
+     "label": "Pinselmitte"
+    },
+    "brushSize": {
+     "label": "Pinselgröße"
+    },
+    "strength": {
+     "label": "Stärke"
+    },
+    "mode": {
+     "label": "Werkzeug",
+     "options": [
+      "Schieben",
+      "Erweitern",
+      "Verkleinern",
+      "Drehen"
+     ]
+    },
+    "angle": {
+     "label": "Schubwinkel"
+    },
+    "hardness": {
+     "label": "Härte"
+    }
+   }
   }
  }
 }
