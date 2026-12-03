@@ -110,6 +110,9 @@ jobs:
         run: |
           rm -rf third_party/whisper.cpp/models third_party/whisper.cpp/examples third_party/whisper.cpp/bindings third_party/ncnn/examples third_party/ncnn/benchmark third_party/ncnn/python third_party/ncnn/images
           echo 'org.gradle.java.home=/usr/lib/jvm/java-21-openjdk-amd64' >> gradle.properties
+      - name: Regenerate localized in-app help from effect catalog
+        run: python3 tools/site_build.py
+
       - name: Build Skia for Android 8
         run: |
           tools/build_skia.sh compat
@@ -166,6 +169,9 @@ jobs:
         run: |
           rm -rf third_party/whisper.cpp/models third_party/whisper.cpp/examples third_party/whisper.cpp/bindings third_party/ncnn/examples third_party/ncnn/benchmark third_party/ncnn/python third_party/ncnn/images
           echo 'org.gradle.java.home=/usr/lib/jvm/java-21-openjdk-amd64' >> gradle.properties
+      - name: Regenerate localized in-app help from effect catalog
+        run: python3 tools/site_build.py
+
       - name: Build Skia for x86_64
         run: |
           tools/build_skia.sh x64
