@@ -55,7 +55,7 @@ Workflow: `.github/workflows/build.yml`.
 - [x] Criar branch isolada `feature/mesh-warp-liquify`.
 - [x] Inspecionar a arquitetura e o workflow de build.
 - [ ] Confirmar assinatura/identidade do pacote e procedimento de instalação lado a lado com a versão original.
-- [ ] Executar build base sem alterações para validar o ambiente do GitHub Actions. O PR #1 foi marcado como pronto para revisão, mas a API de Actions ainda retorna zero execuções e zero status checks; confirmar se Actions está habilitado no fork.
+- [ ] Executar build base sem alterações para validar o ambiente do GitHub Actions. O usuário confirmou que habilitou Actions; foi enviado um commit de sincronização na branch para provocar novo evento do PR e iniciar o workflow.
 
 ### Fase 1 — Mesh Warp
 - [ ] Definir modelo persistente de grade (linhas, colunas, coordenadas de repouso e deslocadas).
@@ -99,5 +99,6 @@ Workflow: `.github/workflows/build.yml`.
 - Liquify inicial: carimbo radial parametrizado com Push, Expand, Contract e Twirl; ainda sem pintura multi-traço, pressão real ou undo/redo por pincelada.
 - Traduções pt-BR dos dois efeitos adicionadas.
 - PR #1 aberto e marcado como pronto para revisão: https://github.com/mateusrprj-prog/AbsentMotion/pull/1.
-- Consulta de Actions após abrir o PR retornou `total_count: 0`; não há execução de CI nem artefato APK até o momento.
+- Usuário confirmou a ativação do GitHub Actions em 2026-12-03; commit posterior no roadmap provoca um novo evento `synchronize` para tentar iniciar o workflow.
+- No momento da última consulta, ainda não havia execução de CI nem artefato APK.
 - APK ainda não compilado nem validado; build exige workflow GitHub Actions com SDK/NDK/Skia.
