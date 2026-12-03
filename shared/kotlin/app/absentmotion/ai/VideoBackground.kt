@@ -127,7 +127,7 @@ private fun channel(v: Float): Int = v.roundToInt().coerceIn(0, 255)
 internal val MatteFollowedEffects = setOf(
     "absent.autoshake", "absent.bend", "absent.box", "absent.brokenglass", "absent.bulge", "absent.pagecurl", "absent.scatterrepeat",
     "absent.circularripple", "absent.cross", "absent.cube", "absent.curl",
-    "absent.cylinder", "absent.puppet", "absent.displacementmap", "absent.echo", "absent.ellipsoid", "absent.facetrack",
+    "absent.cylinder", "absent.meshwarp", "absent.puppet", "absent.liquify", "absent.displacementmap", "absent.echo", "absent.ellipsoid", "absent.facetrack",
     "absent.flip", "absent.fractalwarp", "absent.glass", "absent.glitch",
     "absent.gridrepeat", "absent.heart", "absent.hexagontilerotate", "absent.hexagontileshift",
     "absent.hexagontiling", "absent.hexprism", "absent.hollowbox", "absent.innerbulge",

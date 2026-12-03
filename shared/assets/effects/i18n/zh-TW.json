@@ -10098,6 +10098,57 @@
      ]
     }
    }
+  },
+  "meshwarp": {
+   "name": "Mesh Warp",
+   "description": "使用 3×3 控制網格扭曲圖層。拖曳內部四個控制點即可重新塑造影像；Strength 控制變形程度。控制點可使用關鍵影格製作動畫。",
+   "params": {
+    "topLeft": {
+     "label": "左上"
+    },
+    "topRight": {
+     "label": "右上"
+    },
+    "bottomLeft": {
+     "label": "左下"
+    },
+    "bottomRight": {
+     "label": "右下"
+    },
+    "strength": {
+     "label": "強度"
+    }
+   }
+  },
+  "liquify": {
+   "name": "Liquify",
+   "description": "具有 Push、Expand、Contract 和 Twirl 模式的徑向 Liquify 筆刷。設定筆刷中心、大小、強度和角度。初始版本使用一個可編輯的筆刷印記；多筆畫繪製、筆壓和筆畫歷史將在後續加入。",
+   "params": {
+    "center": {
+     "label": "筆刷中心"
+    },
+    "brushSize": {
+     "label": "筆刷大小"
+    },
+    "strength": {
+     "label": "強度"
+    },
+    "mode": {
+     "label": "工具",
+     "options": [
+      "推動",
+      "擴大",
+      "收縮",
+      "旋轉"
+     ]
+    },
+    "angle": {
+     "label": "推動角度"
+    },
+    "hardness": {
+     "label": "硬度"
+    }
+   }
   }
  }
 }

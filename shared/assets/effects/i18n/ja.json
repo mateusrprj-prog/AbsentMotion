@@ -10098,6 +10098,57 @@
      ]
     }
    }
+  },
+  "meshwarp": {
+   "name": "Mesh Warp",
+   "description": "3×3のコントロールメッシュでレイヤーを変形します。内側の4つのコントロールポイントをドラッグして画像の形を調整します。Strengthで変形量を調整でき、ポイントはキーフレームでアニメーションできます。",
+   "params": {
+    "topLeft": {
+     "label": "左上"
+    },
+    "topRight": {
+     "label": "右上"
+    },
+    "bottomLeft": {
+     "label": "左下"
+    },
+    "bottomRight": {
+     "label": "右下"
+    },
+    "strength": {
+     "label": "強さ"
+    }
+   }
+  },
+  "liquify": {
+   "name": "Liquify",
+   "description": "Push、Expand、Contract、Twirlモードを備えた円形Liquifyブラシです。ブラシの中心、サイズ、強さ、角度を設定します。初期版では編集可能なブラシスタンプを1つ使用します。複数ストローク、筆圧、ストローク履歴は今後追加予定です。",
+   "params": {
+    "center": {
+     "label": "ブラシの中心"
+    },
+    "brushSize": {
+     "label": "ブラシサイズ"
+    },
+    "strength": {
+     "label": "強さ"
+    },
+    "mode": {
+     "label": "ツール",
+     "options": [
+      "押し出す",
+      "拡大",
+      "縮小",
+      "回転"
+     ]
+    },
+    "angle": {
+     "label": "押し出す角度"
+    },
+    "hardness": {
+     "label": "硬さ"
+    }
+   }
   }
  }
 }

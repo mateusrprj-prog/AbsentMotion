@@ -10098,6 +10098,57 @@
      ]
     }
    }
+  },
+  "meshwarp": {
+   "name": "Mesh Warp",
+   "description": "Deformuje warstwę za pomocą siatki kontrolnej 3×3. Przeciągnij cztery wewnętrzne punkty, aby zmienić kształt obrazu; Siła określa stopień deformacji. Punkty można animować klatkami kluczowymi.",
+   "params": {
+    "topLeft": {
+     "label": "Lewy górny"
+    },
+    "topRight": {
+     "label": "Prawy górny"
+    },
+    "bottomLeft": {
+     "label": "Lewy dolny"
+    },
+    "bottomRight": {
+     "label": "Prawy dolny"
+    },
+    "strength": {
+     "label": "Siła"
+    }
+   }
+  },
+  "liquify": {
+   "name": "Liquify",
+   "description": "Promieniowy pędzel Liquify z trybami Push, Expand, Contract i Twirl. Ustaw środek, rozmiar, siłę i kąt pędzla. Pierwsza wersja używa jednego edytowalnego stempla pędzla; wiele pociągnięć, nacisk i historia pojawią się później.",
+   "params": {
+    "center": {
+     "label": "Środek pędzla"
+    },
+    "brushSize": {
+     "label": "Rozmiar pędzla"
+    },
+    "strength": {
+     "label": "Siła"
+    },
+    "mode": {
+     "label": "Narzędzie",
+     "options": [
+      "Pchnij",
+      "Rozszerz",
+      "Zsuń",
+      "Obróć"
+     ]
+    },
+    "angle": {
+     "label": "Kąt wypychania"
+    },
+    "hardness": {
+     "label": "Twardość"
+    }
+   }
   }
  }
 }

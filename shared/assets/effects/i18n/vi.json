@@ -10098,6 +10098,57 @@
      ]
     }
    }
+  },
+  "meshwarp": {
+   "name": "Mesh Warp",
+   "description": "Làm biến dạng lớp bằng lưới điều khiển 3×3. Kéo bốn điểm điều khiển bên trong để định hình lại hình ảnh; Strength điều chỉnh mức độ biến dạng. Có thể tạo hoạt ảnh cho các điểm bằng keyframe.",
+   "params": {
+    "topLeft": {
+     "label": "Trên trái"
+    },
+    "topRight": {
+     "label": "Trên phải"
+    },
+    "bottomLeft": {
+     "label": "Dưới trái"
+    },
+    "bottomRight": {
+     "label": "Dưới phải"
+    },
+    "strength": {
+     "label": "Cường độ"
+    }
+   }
+  },
+  "liquify": {
+   "name": "Liquify",
+   "description": "Cọ Liquify dạng tròn với các chế độ Push, Expand, Contract và Twirl. Đặt tâm, kích thước, cường độ và góc của cọ. Phiên bản đầu sử dụng một dấu cọ có thể chỉnh sửa; thao tác nhiều nét, lực nhấn và lịch sử nét vẽ sẽ được bổ sung sau.",
+   "params": {
+    "center": {
+     "label": "Tâm cọ"
+    },
+    "brushSize": {
+     "label": "Kích thước cọ"
+    },
+    "strength": {
+     "label": "Cường độ"
+    },
+    "mode": {
+     "label": "Công cụ",
+     "options": [
+      "Đẩy",
+      "Mở rộng",
+      "Thu nhỏ",
+      "Xoay"
+     ]
+    },
+    "angle": {
+     "label": "Góc đẩy"
+    },
+    "hardness": {
+     "label": "Độ cứng"
+    }
+   }
   }
  }
 }

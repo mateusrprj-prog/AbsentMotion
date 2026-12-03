@@ -10098,6 +10098,57 @@
      ]
     }
    }
+  },
+  "meshwarp": {
+   "name": "Mesh Warp",
+   "description": "Deforma il livello con una griglia di controllo 3×3. Trascina i quattro punti interni per rimodellare l’immagine; Intensità controlla la miscela della deformazione. I punti possono essere animati con i fotogrammi chiave.",
+   "params": {
+    "topLeft": {
+     "label": "In alto a sinistra"
+    },
+    "topRight": {
+     "label": "In alto a destra"
+    },
+    "bottomLeft": {
+     "label": "In basso a sinistra"
+    },
+    "bottomRight": {
+     "label": "In basso a destra"
+    },
+    "strength": {
+     "label": "Intensità"
+    }
+   }
+  },
+  "liquify": {
+   "name": "Liquify",
+   "description": "Pennello Liquify radiale con modalità Push, Expand, Contract e Twirl. Imposta centro, dimensione, intensità e angolo del pennello. Questa prima versione usa un solo timbro modificabile; la pittura con più tratti, la pressione e la cronologia saranno aggiunte in seguito.",
+   "params": {
+    "center": {
+     "label": "Centro del pennello"
+    },
+    "brushSize": {
+     "label": "Dimensione del pennello"
+    },
+    "strength": {
+     "label": "Intensità"
+    },
+    "mode": {
+     "label": "Strumento",
+     "options": [
+      "Spingi",
+      "Espandi",
+      "Contrai",
+      "Ruota"
+     ]
+    },
+    "angle": {
+     "label": "Angolo di spinta"
+    },
+    "hardness": {
+     "label": "Durezza"
+    }
+   }
   }
  }
 }

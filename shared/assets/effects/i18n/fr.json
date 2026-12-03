@@ -10098,6 +10098,57 @@
      ]
     }
    }
+  },
+  "meshwarp": {
+   "name": "Mesh Warp",
+   "description": "Déforme le calque avec une grille de contrôle 3×3. Déplacez les quatre points intérieurs pour remodeler l’image ; Intensité règle le mélange de la déformation. Les points peuvent être animés avec des images clés.",
+   "params": {
+    "topLeft": {
+     "label": "En haut à gauche"
+    },
+    "topRight": {
+     "label": "En haut à droite"
+    },
+    "bottomLeft": {
+     "label": "En bas à gauche"
+    },
+    "bottomRight": {
+     "label": "En bas à droite"
+    },
+    "strength": {
+     "label": "Intensité"
+    }
+   }
+  },
+  "liquify": {
+   "name": "Liquify",
+   "description": "Pinceau Liquify radial avec les modes Push, Expand, Contract et Twirl. Réglez le centre, la taille, l’intensité et l’angle du pinceau. Cette première version utilise une seule empreinte modifiable ; la peinture à plusieurs traits, la pression et l’historique seront ajoutés plus tard.",
+   "params": {
+    "center": {
+     "label": "Centre du pinceau"
+    },
+    "brushSize": {
+     "label": "Taille du pinceau"
+    },
+    "strength": {
+     "label": "Intensité"
+    },
+    "mode": {
+     "label": "Outil",
+     "options": [
+      "Pousser",
+      "Agrandir",
+      "Rétrécir",
+      "Tourner"
+     ]
+    },
+    "angle": {
+     "label": "Angle de poussée"
+    },
+    "hardness": {
+     "label": "Dureté"
+    }
+   }
   }
  }
 }
