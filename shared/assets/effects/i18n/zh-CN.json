@@ -10098,6 +10098,57 @@
      ]
     }
    }
+  },
+  "meshwarp": {
+   "name": "Mesh Warp",
+   "description": "使用 3×3 控制网格扭曲图层。拖动内部四个控制点即可重新塑造图像；Strength 控制变形程度。控制点可使用关键帧制作动画。",
+   "params": {
+    "topLeft": {
+     "label": "左上"
+    },
+    "topRight": {
+     "label": "右上"
+    },
+    "bottomLeft": {
+     "label": "左下"
+    },
+    "bottomRight": {
+     "label": "右下"
+    },
+    "strength": {
+     "label": "强度"
+    }
+   }
+  },
+  "liquify": {
+   "name": "Liquify",
+   "description": "具有 Push、Expand、Contract 和 Twirl 模式的径向 Liquify 画笔。设置画笔中心、大小、强度和角度。初始版本使用一个可编辑的画笔印记；多笔画绘制、笔压和笔画历史将在后续加入。",
+   "params": {
+    "center": {
+     "label": "画笔中心"
+    },
+    "brushSize": {
+     "label": "画笔大小"
+    },
+    "strength": {
+     "label": "强度"
+    },
+    "mode": {
+     "label": "工具",
+     "options": [
+      "推动",
+      "扩大",
+      "收缩",
+      "旋转"
+     ]
+    },
+    "angle": {
+     "label": "推动角度"
+    },
+    "hardness": {
+     "label": "硬度"
+    }
+   }
   }
  }
 }
