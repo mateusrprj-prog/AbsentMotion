@@ -10098,6 +10098,57 @@
      ]
     }
    }
+  },
+  "meshwarp": {
+   "name": "Mesh Warp",
+   "description": "Katmanı 3×3 kontrol ağıyla deforme eder. Görüntüyü yeniden şekillendirmek için içteki dört kontrol noktasını sürükleyin; Strength deformasyon miktarını ayarlar. Kontrol noktaları anahtar karelerle canlandırılabilir.",
+   "params": {
+    "topLeft": {
+     "label": "Sol üst"
+    },
+    "topRight": {
+     "label": "Sağ üst"
+    },
+    "bottomLeft": {
+     "label": "Sol alt"
+    },
+    "bottomRight": {
+     "label": "Sağ alt"
+    },
+    "strength": {
+     "label": "Güç"
+    }
+   }
+  },
+  "liquify": {
+   "name": "Liquify",
+   "description": "Push, Expand, Contract ve Twirl modlarına sahip radyal Liquify fırçası. Fırça merkezini, boyutunu, gücünü ve açısını ayarlayın. İlk sürüm tek bir düzenlenebilir fırça damgası kullanır; çoklu fırça darbeleri, basınç ve darbe geçmişi daha sonra eklenecek.",
+   "params": {
+    "center": {
+     "label": "Fırça merkezi"
+    },
+    "brushSize": {
+     "label": "Fırça boyutu"
+    },
+    "strength": {
+     "label": "Güç"
+    },
+    "mode": {
+     "label": "Araç",
+     "options": [
+      "İt",
+      "Genişlet",
+      "Daralt",
+      "Döndür"
+     ]
+    },
+    "angle": {
+     "label": "İtme açısı"
+    },
+    "hardness": {
+     "label": "Sertlik"
+    }
+   }
   }
  }
 }
