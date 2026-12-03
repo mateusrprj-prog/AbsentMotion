@@ -10098,6 +10098,57 @@
      ]
     }
    }
+  },
+  "meshwarp": {
+   "name": "Mesh Warp",
+   "description": "Binabaluktot ang layer gamit ang 3×3 control mesh. I-drag ang apat na panloob na control point upang baguhin ang hugis ng larawan; kinokontrol ng Strength ang tindi ng distortion. Maaaring i-animate ang mga punto gamit ang keyframe.",
+   "params": {
+    "topLeft": {
+     "label": "Itaas sa kaliwa"
+    },
+    "topRight": {
+     "label": "Itaas sa kanan"
+    },
+    "bottomLeft": {
+     "label": "Ibaba sa kaliwa"
+    },
+    "bottomRight": {
+     "label": "Ibaba sa kanan"
+    },
+    "strength": {
+     "label": "Lakas"
+    }
+   }
+  },
+  "liquify": {
+   "name": "Liquify",
+   "description": "Radial na Liquify brush na may Push, Expand, Contract, at Twirl. Itakda ang gitna, laki, lakas, at anggulo ng brush. Isang editable na brush stamp muna ang bersyong ito; idaragdag sa susunod ang maraming stroke, pressure, at stroke history.",
+   "params": {
+    "center": {
+     "label": "Gitna ng brush"
+    },
+    "brushSize": {
+     "label": "Laki ng brush"
+    },
+    "strength": {
+     "label": "Lakas"
+    },
+    "mode": {
+     "label": "Tool",
+     "options": [
+      "Itulak",
+      "Palawakin",
+      "Paliitin",
+      "Iikot"
+     ]
+    },
+    "angle": {
+     "label": "Anggulo ng pagtulak"
+    },
+    "hardness": {
+     "label": "Tigas"
+    }
+   }
   }
  }
 }
