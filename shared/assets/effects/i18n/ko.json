@@ -10098,6 +10098,57 @@
      ]
     }
    }
+  },
+  "meshwarp": {
+   "name": "Mesh Warp",
+   "description": "3×3 제어 메시로 레이어를 변형합니다. 안쪽의 네 제어점을 드래그해 이미지 모양을 바꾸고 Strength로 변형 강도를 조절합니다. 제어점은 키프레임으로 애니메이션할 수 있습니다.",
+   "params": {
+    "topLeft": {
+     "label": "왼쪽 위"
+    },
+    "topRight": {
+     "label": "오른쪽 위"
+    },
+    "bottomLeft": {
+     "label": "왼쪽 아래"
+    },
+    "bottomRight": {
+     "label": "오른쪽 아래"
+    },
+    "strength": {
+     "label": "강도"
+    }
+   }
+  },
+  "liquify": {
+   "name": "Liquify",
+   "description": "Push, Expand, Contract, Twirl 모드를 제공하는 방사형 Liquify 브러시입니다. 브러시 중심, 크기, 강도, 각도를 설정하세요. 초기 버전은 편집 가능한 브러시 스탬프 하나를 사용하며, 여러 스트로크, 필압, 스트로크 기록은 추후 추가됩니다.",
+   "params": {
+    "center": {
+     "label": "브러시 중심"
+    },
+    "brushSize": {
+     "label": "브러시 크기"
+    },
+    "strength": {
+     "label": "강도"
+    },
+    "mode": {
+     "label": "도구",
+     "options": [
+      "밀기",
+      "확장",
+      "축소",
+      "회전"
+     ]
+    },
+    "angle": {
+     "label": "밀기 각도"
+    },
+    "hardness": {
+     "label": "경도"
+    }
+   }
   }
  }
 }
