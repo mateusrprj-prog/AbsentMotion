@@ -2,7 +2,6 @@
  "id": "meshwarp",
  "name": "Mesh Warp",
  "category": "distort",
- "since": "5.5.0",
  "description": "Deforms the layer with a 3-by-3 control mesh. Move the four inner control points to reshape the image; Strength blends the deformation. Control points are animatable like other effect parameters.",
  "params": [
   {
